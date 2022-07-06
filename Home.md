@@ -12,5 +12,5 @@ The following documents will detail the design philosophy of **Lacks** which is 
 
 [Frontend routes and components](https://github.com/enintoah/lacks/wiki/Frontend-routes-and-components)
 
-[Backend routes]
+[Backend routes](https://github.com/enintoah/lacks/wiki/Backend-Routes)
 
