@@ -8,7 +8,7 @@ The following documents will detail the design philosophy of **Lacks** which is 
 
 [Schema](https://github.com/enintoah/lacks/wiki/Schema)
 
-[Sample State]
+[Sample State](https://github.com/enintoah/lacks/wiki/Sample-State)
 
 [Frontend routes and components]
 
