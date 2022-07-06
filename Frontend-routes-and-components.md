@@ -14,8 +14,8 @@
 
  * * `messages`
 
- * * `chat box`
+* * `chat box`
 
- * * `top bar` 
+* * `top bar` 
 
  
