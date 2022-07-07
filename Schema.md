@@ -13,6 +13,9 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 * Stores all users. 
+* `session_token` is unique
+* `username` is indexed and unique
+* `has_many workspaces`
 
 ## Workspaces
 
@@ -25,7 +28,9 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 * Stores all Workspaces and the users who created them. 
-* has_many channels
+* `name` is unique and indexed. 
+* `has_many channels`
+* `has_many users`
 
 ## Workspaces and Users Joins Table
 
@@ -37,7 +42,9 @@ workspace_id | integer | not null, indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
-* Stores what users belong to what channel. 
+* Stores what users belong to what Workspace.
+* `user_id` and `workspace_id` are foreign keys. 
+
 
 ## Channels
 
@@ -50,7 +57,9 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 * Stores all channels. 
-* belongs_to workspaces
+* `belongs_to workspaces`
+* `workspace_id` is a foreign key
+
 
 ## Users Join Table 
 
@@ -63,6 +72,8 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 * Stores which user is current messaging who. 
+* `user_id` and `second_user_id` refer to people who are directly messaging each other. 
+* does not store the messages themselves. 
 
 ## Users Message Table
 
@@ -76,7 +87,10 @@ body | text | not null
 created_at | datetime | not null
 updated_at | datetime | not null
 
-* Stores all the messages. 
+* Stores all the direct messages.
+* `author_id` refers to who sent the message. It is a foreign key.
+* `user_join_id` refers to the private message. 
+* `user_id` refers to the second person who is receiving the message. 
 
 ## Channel Messages
 
@@ -90,3 +104,6 @@ created_at | datetime | not null
 updated_at | datetime | not null
 
 * Stores channel messages.
+* `channel_id` is a foreign key.
+* `belongs_to channels` 
+* `user_id` refers to the person sending the message. foreign key.
