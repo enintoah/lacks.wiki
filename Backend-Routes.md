@@ -29,4 +29,4 @@
 * `POST /api/dm` - create a direct message
 
 `Private Message` 
-* `POST /api/pm' - create a private message 
+* `POST /api/pm` - create a private message 
