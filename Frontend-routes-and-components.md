@@ -12,10 +12,10 @@
 * `/workspace`
 * * `Sidebar`
 
- * * `messages`
+ * * `Messages`
 
-* * `chat box`
+* * `ChatBox`
 
-* * `top bar` 
+* * `TopBar` 
 
  
