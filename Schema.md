@@ -2,7 +2,7 @@
 
 ## Users
 
-column name | data type | details
+`column name` | `data type` | `details`
 -- | -- | --
 id | integer | not null, primary key
 name | string | not null, indexed, unique
@@ -20,7 +20,7 @@ updated_at | datetime | not null
 
 ## Workspaces
 
-column name | data type | details
+`column name` | `data type` | `details`
 -- | -- | --
 id | integer | not null, primary key
 name | string | not null, indexed, unique
@@ -36,7 +36,7 @@ updated_at | datetime | not null
 
 ## Workspaces and Users Joins Table
 
-column name | data type | details
+`column name` | `data type` | `details`
 -- | -- | --
 id | integer | not null, primary key
 user_id | integer | not null, indexed, foreign key
@@ -50,7 +50,7 @@ updated_at | datetime | not null
 
 ## Channels
 
-column name | data type | details
+`column name` | `data type` | `details`
 -- | -- | --
 id | integer | not null, primary key
 workspace_id | integer | not null, indexed, foreign key
@@ -66,7 +66,7 @@ updated_at | datetime | not null
 
 ## Users Join Table 
 
-column name | data type | details
+`column name` | `data type` | `details`
 -- | -- | --
 id | integer | not null, primary key
 user_id | integer | not null, indexed, foreign key
@@ -81,7 +81,7 @@ updated_at | datetime | not null
 
 ## Users Message Table
 
-column name | data type | details
+`column name` | `data type` | `details`
 -- | -- | --
 id | integer | not null, primary key
 author_id | integer | not null, indexed, foreign key
@@ -99,7 +99,7 @@ updated_at | datetime | not null
 
 ## Channel Messages
 
-column name | data type | details
+`column name` | `data type` | `details`
 -- | -- | --
 id | integer | not null, primary key
 channel_id | integer | not null, indexed, foreign key
