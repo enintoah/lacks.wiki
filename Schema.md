@@ -24,7 +24,7 @@ column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
 `name` | string | not null, indexed, unique
-`user_id` | integer | not null, indexed
+`owner_id` | integer | not null, indexed
 `created_at` | datetime | not null
 `updated_at` | datetime | not null
 
