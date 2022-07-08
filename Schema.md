@@ -85,7 +85,7 @@ column name | data type | details
 -- | -- | --
 `id` | integer | not null, primary key
 `author_id` | integer | not null, indexed, foreign key
-`user_join_id` | integer | not null, indexed, foreign key
+`conversation_id` | integer | not null, indexed, foreign key
 `user_id` | integer | not null, indexed, foreign key
 `body` | text | not null
 `created_at` | datetime | not null
