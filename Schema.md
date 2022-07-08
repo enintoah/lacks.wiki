@@ -64,7 +64,7 @@ column name | data type | details
 *`workspace_id` is indexed  
 
 
-## Users Join Table 
+## Conversations Table 
 
 column name | data type | details
 -- | -- | --
