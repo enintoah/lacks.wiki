@@ -93,7 +93,7 @@ column name | data type | details
 
 * Stores all the direct messages.
 * `author_id` refers to who sent the message. It is a foreign key.
-* `user_join_id` refers to the private message. 
+* `conversation_id` refers to the private message. 
 * `user_id` refers to the second person who is receiving the message. 
 * `author_id`, `user_join_id`, and `user_id` are indexed and foreign keys. 
 
