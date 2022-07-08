@@ -34,7 +34,7 @@ column name | data type | details
 * `has_many users`
 * `user_id` is indexed 
 
-## Workspaces and Users Joins Table
+## UsersWorkspaces
 
 column name | data type | details
 -- | -- | --
